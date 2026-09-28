@@ -1,7 +1,6 @@
 import { MapPin, Mail, Download } from 'lucide-react';
 import { TECHNICAL_INTERESTS } from '../constants/Constants';
 
-const API = import.meta.env.VITE_API_BASE_URL || '';
 
 export default function About() {
   return (
@@ -59,19 +58,21 @@ export default function About() {
 
             <div className="flex gap-3 w-full">
               <a
-                href={`${API}/api/download/resume/pdf`}
-                download="Prakhar_Agrawal_Resume.pdf"
-                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-accent text-primary text-sm font-mono rounded-lg hover:opacity-90 transition-all w-full text-center"
+                href="https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCpKzENdAcbTqRuCaUUJa3AAQKnEMOkjoVYSEWwdudWWPc?e=yKCn4k"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 px-4 py-2.5 border border-accent/30 text-accent text-sm font-mono rounded-lg hover:bg-accent/25 transition-all w-full text-center"
               >
-                <Download size={15} /> Resume (PDF)
+                <Download size={15} /> Resume (CCE)
               </a>
 
               <a
-                href={`${API}/api/download/resume/docx`}
-                download="Prakhar_Agrawal_Resume.docx"
-                className="flex items-center justify-center gap-2 px-4 py-2.5 border border-accent/30 text-accent text-sm font-mono rounded-lg hover:bg-accent/5 transition-all w-full text-center"
+                href="https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQAubcf6r1sbQbVmxrHew3WQAVCxlzbuXW2oz9h_DGan1Wk?e=CQQRZI"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 px-4 py-2.5 border border-accent/30 text-accent text-sm font-mono rounded-lg hover:bg-accent/25 transition-all w-full text-center"
               >
-                <Download size={15} /> Resume (Word)
+                <Download size={15} /> Resume (CSE)
               </a>
             </div>
           </div>
