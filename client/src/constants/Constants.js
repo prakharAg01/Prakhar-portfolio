@@ -86,16 +86,40 @@ export const TIMELINE_DATA = [
 
 export const CERTIFICATIONS_DATA = [
   {
+    name: "Adobe Hackathon 2026 - Participation",
+    organization: "Adobe",
+    logo: Code,
+    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCxrizchX8OQprD2ADHlTdiAQ8CxnpZE3FTipXMTv0qTK0?e=9ISNkn"
+  },
+  {
     name: "C-Programming Course",
     organization: "Infosys Springboard",
     logo: CodeXml,
     url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQDgQHMSule7RaX3Ahxhi-TaAYz8yrnkeiA-X5xkZoNHC2k?e=sRjcgL",
   },
   {
+    name: "Digital System Design using open-source EDA tools",
+    organization: "Object Automation System Solutions",
+    logo: Code,
+    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCb5YnUzJTMQ7a_xrNLmqR0AUineBTwJJJjieofqJprs6s?e=cNGf0w"
+  },
+  {
     name: "Hands-on Training, Research Aspects and Demonstrations in 5G Use Case Lab",
     organization: "AICTE Training And Learning (ATAL) Academy",
     logo: RadioTower,
     url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCtECgDOI3fSY-LJyxn_rYbAXOD2Y2wDpW2h_pSPHB0sIw?e=FIjYt6",
+  },
+  {
+    name: "IEEE Chandicon 2026 - Presentation",
+    organization: "IEEE",
+    logo: RadioTower,
+    url: "https://jklujaipur-my.sharepoint.com/:b:/r/personal/prakharagrawal_jklu_edu_in/Documents/Certificates/Cerificate_IEEE_Chandicon_2026.pdf?d=w6119554d0f98444cb49f80e95ce0fb1b&csf=1&web=1&e=4F5p65"
+  },
+  {
+    name: "Introduction to Drone Engineering",
+    organization: "Elecon Aerotech",
+    logo: RadioTower,
+    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQB5OTPZSoVQQ7hIn9nBOy1cAXjNRo1NmBHpnYfotUAOddE?e=gasXZ7",
   },
   {
     name: "Learn Python Programming",
@@ -117,15 +141,15 @@ export const CERTIFICATIONS_DATA = [
   },
   {
     name: "Programming in C",
-    organization: "Infosys Springboard",
-    logo: CodeXml,
-    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQBZ17GdQAa-QJV-BcAN9mWYAY7CY6AdHQI7QrSfCkpoPYM?e=HCkP7G",
-  },
-  {
-    name: "Programming in C",
     organization: "CodeChef",
     logo: CodeXml,
     url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQD709jK9XO7TL2eXIeWhVmvAeNKXvCXKCZpmbuAaobSmmA?e=cTXeTa",
+  },
+  {
+    name: "Programming in C",
+    organization: "Infosys Springboard",
+    logo: CodeXml,
+    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQBZ17GdQAa-QJV-BcAN9mWYAY7CY6AdHQI7QrSfCkpoPYM?e=HCkP7G",
   },
   {
     name: "Red Hat System Administration I",
@@ -133,71 +157,96 @@ export const CERTIFICATIONS_DATA = [
     logo: CodeXml,
     url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQAqRyNJXkW6S7Dn9L1msngmATLRdLpuEAqf08zY3d-boZ8?e=0Dm43t",
   },
-  {
-    name: "Introduction to Drone Engineering",
-    organization: "Elecon Aerotech",
-    logo: RadioTower,
-    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQB5OTPZSoVQQ7hIn9nBOy1cAXjNRo1NmBHpnYfotUAOddE?e=gasXZ7",
-  },
-  {
-    name: "Digital System Design using open-source EDA tools",
-    organization: "Object Automation System Solutions",
-    logo: Code,
-    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCb5YnUzJTMQ7a_xrNLmqR0AUineBTwJJJjieofqJprs6s?e=cNGf0w"
-  },
-  {
-    name: "Adobe Hackathon 2026 - Participation",
-    organization: "Adobe",
-    logo: Code,
-    url: "https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCxrizchX8OQprD2ADHlTdiAQ8CxnpZE3FTipXMTv0qTK0?e=9ISNkn"
-  },
-  {
-    name: "IEEE Chandicon 2026 - Presentation",
-    organization: "IEEE",
-    logo: RadioTower,
-    url: "https://jklujaipur-my.sharepoint.com/:b:/r/personal/prakharagrawal_jklu_edu_in/Documents/Certificates/Cerificate_IEEE_Chandicon_2026.pdf?d=w6119554d0f98444cb49f80e95ce0fb1b&csf=1&web=1&e=4F5p65"
-  }
+];
 
+export const PUBLICATIONS_DATA = [
+  {
+    title: "Robust Physical Layer Authentication via Machine Learning on DSP-Derived Channel Features",
+    authors: ["Dr. Rajnish Kumar", "Prakhar Agrawal", "Aahan Bansal", "Menanki Shekhawat"],
+    highlightAuthor: "Prakhar Agrawal",
+    conference: "IEEE Chandigarh Sub-Section International Conference (Chandicon) 2026",
+    conferencShort: "IEEE Chandicon 2026",
+    location: "Chandigarh, India",
+    date: "August, 2026",
+    abstract: "Physical layer authentication (PLA) has emerged as an effective approach for securing wireless communication systems by leveraging the inherent channel characteristics. In this work, we propose a machine learning (ML)-based channel authentication that exploits digital signal processing (DSP) features extracted from received signals. Both time-domain statistics, including energy and higher-order moments, and frequency-domain descriptors, such as spectral centroid, spectral spread, and power spectral density components, are extracted to capture channel-dependent signatures. A simulation framework is developed by modeling the legitimate channel with slight variations and a spatially distinct attacker channel under varying signal-to-noise ratio (SNR) conditions. A Random Forest classifier is employed to learn discriminative patterns in the multi-dimensional feature space. To benchmark performance, a classical distance-based threshold detector is implemented as a baseline and compared to ML methods. Simulation results show that the proposed method outperforms the classical detector and achieves higher authentication performance with an accuracy of 0.89 and an are under ROC curve (AUC) of 0.97. The proposed method significantly outperforms the baseline detector, achieving better detection probability across all false alarm rates. These results confirm that integrating DSP-based feature extraction with ML provides a highly effective and scalable solution for physical layer authentication in wireless communication systems.",
+    tags: ["Physical Layer Authentication", "Machine Learning", "Digital Signal Processing", "Random Forest", "Wireless Security", "Signal Processing"],
+    paperUrl: "",       // Add your IEEE Xplore or DOI link here
+    presentedAt: true,
+  },
 ];
 
 export const SKILLS_DATA = [
   {
-    category: "Hardware Description Languages",
+    category: "RTL & Hardware Design",
     skills: [
-      { name: "Verilog", level: 75 },
-      { name: "SystemVerilog", level: 60 },
-      { name: "VHDL", level: 80 },
-    ]
+      { name: "Verilog" },
+      { name: "SystemVerilog" },
+      { name: "VHDL" },
+    ],
   },
+
   {
     category: "Programming Languages",
     skills: [
-      { name: "C", level: 75 },
-      { name: "Python", level: 70 },
-      { name: "JavaScript", level: 70 },
-      { name: "C++", level: 50 },
-    ]
+      { name: "C++" },
+      { name: "C" },
+      { name: "Python" },
+      { name: "JavaScript" },
+    ],
   },
+
   {
-    category: "Tools & Technologies",
+    category: "Embedded & Hardware-Software Systems",
     skills: [
-      { name: "Xilinx Vivado", level: 75 },
-      { name: "MATLAB", level: 65 },
-      { name: "Scilab", level: 55 },
-      { name: "Arduino", level: 70 },
-      { name: "Raspberry Pi", level: 65 },
-      { name: "Linux", level: 60 },
-    ]
+      { name: "Raspberry Pi" },
+      { name: "Arduino" },
+      { name: "CAN" },
+      { name: "UART" },
+      { name: "SPI" },
+      { name: "Computer Architecture" },
+    ],
   },
+
   {
-    category: "Web Development",
+    category: "Software Development",
     skills: [
-      { name: "React.js", level: 70 },
-      { name: "Node.js", level: 75 },
-      { name: "Express.js", level: 70 },
-      { name: "HTML/CSS", level: 65 },
-    ]
-  }
+      { name: "React.js" },
+      { name: "Redux" },
+      { name: "Node.js" },
+      { name: "Express.js" },
+      { name: "MongoDB" },
+      { name: "REST APIs" },
+      { name: "HTML5" },
+      { name: "CSS3" },
+      { name: "Tailwind CSS" },
+    ],
+  },
+
+  {
+    category: "Engineering & Development Tools",
+    skills: [
+      { name: "Xilinx Vivado" },
+      { name: "GHDL" },
+      { name: "Yosys" },
+      { name: "OpenROAD" },
+      { name: "MATLAB" },
+      { name: "Linux" },
+      { name: "Git" },
+      { name: "GitHub" },
+      { name: "Postman" },
+    ],
+  },
+
+  {
+    category: "Core CS Fundamentals",
+    skills: [
+      { name: "Data Structures & Algorithms" },
+      { name: "Object-Oriented Programming" },
+      { name: "Operating Systems" },
+      { name: "Computer Networks" },
+      { name: "DBMS" },
+    ],
+  },
 ];
 
 export const SOCIAL_LINKS = [
@@ -210,6 +259,7 @@ export const FOOTER_NAV = [
   { name: "About", href: "/#about" },
   { name: "Skills", href: "/#skills" },
   { name: "Projects", href: "/#projects" },
+  { name: "Publications", href: "/#publications" },
   { name: "Credentials", href: "/#credentials" },
   { name: "Contact", href: "/#contact" },
 ];

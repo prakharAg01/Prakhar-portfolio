@@ -4,6 +4,7 @@ import About from "../components/About";
 import Skills from "../components/Skills";
 import Projects from "../components/Projects";
 import Credentials from "../components/Credentials";
+import Publications from "../components/Publications";
 import Contact from "../components/Contact";
 import { ROLES } from "../constants/Constants";
 
@@ -86,6 +87,7 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
+      <Publications />
       <Credentials />
       <Contact />
     </MainLayout>

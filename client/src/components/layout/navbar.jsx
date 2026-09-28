@@ -35,6 +35,7 @@ const Navbar = () => {
           <a href="#about" className="hover:text-accent-hover transition-colors">About</a>
           <a href="#skills" className="hover:text-accent-hover transition-colors">Skills</a>
           <a href="#projects" className="hover:text-accent-hover transition-colors">Projects</a>
+          <a href="#publications" className="hover:text-accent-hover transition-colors">Publications</a>
           <a href="#credentials" className="hover:text-accent-hover transition-colors">Credentials</a>
           <a href="#contact" className="hover:text-accent-hover transition-colors">Contact</a>
         </div>
@@ -81,6 +82,7 @@ const Navbar = () => {
           <a href="#about" onClick={toggleMenu} className="text-heading font-medium hover:text-accent-hover">About</a>
           <a href="#skills" onClick={toggleMenu} className="text-heading font-medium hover:text-accent-hover">Skills</a>
           <a href="#projects" onClick={toggleMenu} className="text-heading font-medium hover:text-accent-hover">Projects</a>
+          <a href="#publications" onClick={toggleMenu} className="text-heading font-medium hover:text-accent-hover">Publications</a>
           <a href="#credentials" onClick={toggleMenu} className="text-heading font-medium hover:text-accent-hover">Credentials</a>
           <a href="#contact" onClick={toggleMenu} className="text-heading font-medium hover:text-accent-hover">Contact</a>
 
