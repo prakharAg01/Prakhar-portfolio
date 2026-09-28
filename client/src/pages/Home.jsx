@@ -36,17 +36,17 @@ export default function Home() {
           </p>
 
           <div className="flex gap-4">
-            <a
+            {/* <a
               href={`${API}/api/download/resume/pdf`}
               download="Prakhar_Agrawal_Resume.pdf"
               className="mt-10 px-8 py-4 font-mono font-bold text-sm text-primary bg-accent border border-accent rounded hover:bg-accent/80 hover:text-primary transition-colors duration-300 animate-fade-up inline-block text-center"
               style={{ animationDelay: '500ms' }}
             >
-              Download CV
-            </a>
+              Download 
+            </a> */}
             <a
               href="#contact"
-              className="mt-10 px-8 py-4 font-mono text-sm text-accent bg-transparent border border-accent rounded hover:bg-accent/80 hover:text-primary transition-colors duration-300 animate-fade-up inline-block text-center"
+              className="mt-10 px-8 py-4 font-mono font-bold text-sm text-primary bg-accent border border-accent rounded hover:bg-accent/80 hover:text-primary transition-colors duration-300 animate-fade-up inline-block text-center"
               style={{ animationDelay: '500ms' }}
             >
               Let's Talk

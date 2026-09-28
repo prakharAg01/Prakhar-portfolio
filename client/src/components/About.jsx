@@ -61,7 +61,7 @@ export default function About() {
                 href="https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQCpKzENdAcbTqRuCaUUJa3AAQKnEMOkjoVYSEWwdudWWPc?e=yKCn4k"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 px-4 py-2.5 border border-accent/30 text-accent text-sm font-mono rounded-lg hover:bg-accent/25 transition-all w-full text-center"
+                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-accent border border-accent/30 text-primary text-sm font-mono rounded-lg hover:bg-accent/25 hover:text-accent transition-all w-full text-center"
               >
                 <Download size={15} /> Resume (CCE)
               </a>
@@ -70,7 +70,7 @@ export default function About() {
                 href="https://jklujaipur-my.sharepoint.com/:b:/g/personal/prakharagrawal_jklu_edu_in/IQAubcf6r1sbQbVmxrHew3WQAVCxlzbuXW2oz9h_DGan1Wk?e=CQQRZI"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 px-4 py-2.5 border border-accent/30 text-accent text-sm font-mono rounded-lg hover:bg-accent/25 transition-all w-full text-center"
+                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-accent border border-accent/30 text-primary text-sm font-mono rounded-lg hover:bg-accent/25 hover:text-accent transition-all w-full text-center"
               >
                 <Download size={15} /> Resume (CSE)
               </a>
