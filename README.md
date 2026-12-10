@@ -76,10 +76,9 @@ Prakhar-portfolio/
     ├── models/
     │   └── contacts.js            # Mongoose schema for contact messages
     ├── files/                     # Resume files (gitignored)
+    │   ├── Prakhar_Agrawal_CV.pdf
     │   ├── Prakhar_Agrawal_Resume_CCE.pdf
-    │   ├── Prakhar_Agrawal_Resume_CSE.pdf
-    │   ├── Prakhar_Agrawal_Resume.pdf
-    │   └── Prakhar_Agrawal_Resume.docx
+    │   └── Prakhar_Agrawal_Resume_CSE.pdf
     ├── server.js                  # App entry point
     ├── config.env                 # Local env config (gitignored)
     ├── .env.example
@@ -132,10 +131,9 @@ EMAIL_PASS=your_16_char_app_password_no_spaces
 Place your resume files inside `server/files/`:
 
 ```
+server/files/Prakhar_Agrawal_CV.pdf
 server/files/Prakhar_Agrawal_Resume_CCE.pdf
 server/files/Prakhar_Agrawal_Resume_CSE.pdf
-server/files/Prakhar_Agrawal_Resume.pdf
-server/files/Prakhar_Agrawal_Resume.docx
 ```
 
 Start the backend server:
@@ -183,10 +181,9 @@ npm run dev
 |---|---|---|
 | `GET` | `/api/health` | Server health check |
 | `POST` | `/api/contact` | Submit contact form |
+| `GET` | `/api/download/resume/cv` | Download complete CV as PDF |
 | `GET` | `/api/download/resume/cce` | Download CCE resume as PDF |
 | `GET` | `/api/download/resume/cse` | Download CSE resume as PDF |
-| `GET` | `/api/download/resume/pdf` | Download resume as PDF |
-| `GET` | `/api/download/resume/docx` | Download resume as Word document |
 
 ---
 

@@ -33,10 +33,10 @@ app.get('/api/health', (req, res) => {
 app.use('/api/contact', contactRouter)
 
 const RESUME_FILES = {
+  cv: 'Prakhar_Agrawal_CV.pdf',
   cce: 'Prakhar_Agrawal_Resume_CCE.pdf',
   cse: 'Prakhar_Agrawal_Resume_CSE.pdf',
-  pdf: 'Prakhar_Agrawal_Resume.pdf',
-  docx: 'Prakhar_Agrawal_Resume.docx',
+  pdf: 'Prakhar_Agrawal_CV.pdf',
 }
 
 app.get('/api/download/resume/:variant', (req, res) => {

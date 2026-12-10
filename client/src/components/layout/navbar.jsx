@@ -53,7 +53,7 @@ const Navbar = () => {
 
           {/* Resume Button */}
           <a
-            href={`${API}/api/download/resume/pdf`}
+            href={`${API}/api/download/resume/cv`}
             download="Prakhar_Agrawal_CV.pdf"
             className="px-5 py-2 text-sm font-medium text-primary bg-accent rounded-sm hover:bg-accent-hover transition-colors shadow-sm"
           >
@@ -93,12 +93,12 @@ const Navbar = () => {
               {isDarkMode ? <Sun /> : <Moon />}
             </button>
             <a
-              href={`${API}/api/download/resume/pdf`}
-              download="Prakhar_Agrawal_Resume.pdf"
+              href={`${API}/api/download/resume/cv`}
+              download="Prakhar_Agrawal_CV.pdf"
               onClick={toggleMenu}
               className="px-5 py-2 text-sm font-medium text-primary bg-accent rounded-sm text-center shadow-sm hover:bg-accent-hover"
             >
-              Download Resume
+              Complete CV
             </a>
           </div>
         </div>
