@@ -10,6 +10,13 @@ export const ROLES = [
 
 export const PROJECTS_DATA = [
   {
+    title: "CAN Protocol Controller on FPGA",
+    description: "Designed, simulated, and implemented a modular Classical CAN 2.0A/B protocol controller in synthesizable SystemVerilog on an Artix-7 FPGA (Nexys 4 DDR), verified via self-checking testbenches and 500 kbps differential bus communication with an Arduino Uno + MCP2515 node.",
+    techStack: ["SystemVerilog", "FPGA", "Verilog", "VLSI"],
+    categories: ["FPGA", "VLSI"],
+    githubUrl: "https://github.com/prakharAg01/CAN-controller-FPGA"
+  },
+  {
     title: "ASL Recognition",
     description: "Real-time American Sign Language (ASL) alphabet recognition using MediaPipe and Random Forest, deployed on Raspberry Pi. Includes dataset preparation, landmark detection, model training, and live gesture prediction via webcam.",
     techStack: ["Python", "Raspberry Pi", "MediaPipe", "Random Forest"],

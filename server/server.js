@@ -32,20 +32,28 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/contact', contactRouter)
 
-app.get('/api/download/resume/pdf', (req, res) => {
-  const filePath = path.join(__dirname, 'files', 'Prakhar_Agrawal_Resume.pdf')
-  res.download(filePath, 'Prakhar_Agrawal_Resume.pdf', (err) => {
-    if (err && !res.headersSent) {
-      res.status(500).json({ message: 'Failed to download PDF' })
-    }
-  })
-})
+const RESUME_FILES = {
+  cce: 'Prakhar_Agrawal_Resume_CCE.pdf',
+  cse: 'Prakhar_Agrawal_Resume_CSE.pdf',
+  pdf: 'Prakhar_Agrawal_Resume.pdf',
+  docx: 'Prakhar_Agrawal_Resume.docx',
+}
 
-app.get('/api/download/resume/docx', (req, res) => {
-  const filePath = path.join(__dirname, 'files', 'Prakhar_Agrawal_Resume.docx')
-  res.download(filePath, 'Prakhar_Agrawal_Resume.docx', (err) => {
+app.get('/api/download/resume/:variant', (req, res) => {
+  const variant = req.params.variant.toLowerCase()
+  const filename = RESUME_FILES[variant]
+
+  if (!filename) {
+    return res.status(404).json({ message: 'Resume variant not found' })
+  }
+
+  const filePath = path.join(__dirname, 'files', filename)
+  res.download(filePath, filename, (err) => {
     if (err && !res.headersSent) {
-      res.status(500).json({ message: 'Failed to download DOCX' })
+      const status = err.code === 'ENOENT' ? 404 : 500
+      res.status(status).json({
+        message: status === 404 ? `Resume file not found: ${filename}` : `Failed to download ${variant.toUpperCase()}`,
+      })
     }
   })
 })

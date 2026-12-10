@@ -54,10 +54,10 @@ const Navbar = () => {
           {/* Resume Button */}
           <a
             href={`${API}/api/download/resume/pdf`}
-            download="Prakhar_Agrawal_Resume.pdf"
+            download="Prakhar_Agrawal_CV.pdf"
             className="px-5 py-2 text-sm font-medium text-primary bg-accent rounded-sm hover:bg-accent-hover transition-colors shadow-sm"
           >
-            Resume
+            Complete CV
           </a>
         </div>
 
